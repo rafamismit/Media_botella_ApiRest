@@ -1,0 +1,13 @@
+# Paquetes y dependencias en cualquier nivel
+**/node_modules/
+**/vendor/
+
+# Archivos de sistema y editores
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos comprimidos (como tu backend.zip si ya no lo ocupas)
+*.zip
+*.rar
